@@ -153,6 +153,10 @@
 
         </div>
 
+         <a href="viewProfiles.jsp" class="back-button">
+            View All Profiles
+        </a>   
+            
         <a href="index.html" class="back-button">
             ← Back to Profile Form
         </a>
